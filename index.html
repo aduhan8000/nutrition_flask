@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nutrition App</title>
+    <link rel="stylesheet" href="/static/index.css">
+</head>
+
+<body>
+
+    <h1>Nutrition Checker</h1>
+
+    <form action="/getNutrition" method="POST">
+        <label for="food">Food and Amount:</label>
+        <input type="text" id="food" name="food" placeholder="e.g. 100g apple" required>
+        <br><br>
+        <button type="submit" class="btn">Get Nutrition</button>
+    </form>
+
+    {% if data %}
+    <hr>
+
+    <h2>{{ data.food }}</h2>
+
+    <p>
+        <strong>Serving Size:</strong>
+        {{ data.serving_size }} g
+    </p>
+    <p>
+        <strong> Amount of sodium: </strong>
+        {{data.sodium_mg}} mg
+    </p>
+
+    <p>
+        <strong>Fat Amount:</strong>
+        {{ data.fat_amount }} g
+    </p>
+
+    <p>
+        <strong>Sugar Amount:</strong>
+        {{ data.sugar_amount }} g
+    </p>
+
+    {% elif error %}
+    <p style="color:red;">
+        {{ error }}
+    </p>
+    {% endif %}
+
+</body>
+
+</html>
