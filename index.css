@@ -1,0 +1,30 @@
+body{
+    background-color:rgb(121, 148, 175);
+}
+input{
+    padding: 3px 3px ;
+    background-color: rgb(184, 211, 237);
+    border:2px;
+    color: rgb(0, 0, 0);
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif
+}
+label{
+    font-size:1.3em ;
+}
+
+
+.btn {
+
+    padding: 10px 20px;
+    font-size: 1.5em;
+    color: white;
+    background-color: hsl(214, 100%, 74%);
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.25s;
+
+}
+
+.btn:hover {
+    background-color: hsl(214, 82%, 38%);
+}
